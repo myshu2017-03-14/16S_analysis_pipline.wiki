@@ -2,6 +2,8 @@
 16S rRNA analysis pipline
 
 Contents
+1. [Data filtering and pre-proccessing](https://github.com/myshu2017-03-14/16S_analysis_pipline/wiki/Data-filtering-and-pre-proccessing)
+
 Alpha diversity analysis
 
 
