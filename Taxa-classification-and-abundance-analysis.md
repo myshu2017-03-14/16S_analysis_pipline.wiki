@@ -29,5 +29,11 @@ The output plot just as below: (Do not clustering for samples and add group info
 ![taxa_heatmap](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/taxa_heatmap.png)
 
 ## Rank Abundance plots
+We can easily finish this analysis using **qiime**.
+```
+plot_rank_abundance_graph.py -i otu_table.biom -s '*' -n -x -f png -v -o all_plot_rank_aboundance.png
+```
+The plots :
 
+![all_plot_rank_aboundance](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/all_plot_rank_aboundance.png)
 ## Tree of samples
