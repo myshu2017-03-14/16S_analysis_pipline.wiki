@@ -32,3 +32,6 @@ The results includes below files:
 The plots just like below:
 
 ![specaccum_cur](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/specaccum_cur.jpg)
+
+
+
