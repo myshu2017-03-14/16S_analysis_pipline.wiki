@@ -3,7 +3,7 @@
 
 Contents
 1. [Data filtering and pre-proccessing](https://github.com/myshu2017-03-14/16S_analysis_pipline/wiki/Data-filtering-and-pre-proccessing)
-
+2. [OTU analysis (Usearch)](https://github.com/myshu2017-03-14/16S_analysis_pipline/wiki/OTU-analysis-(Usearch))
 Alpha diversity analysis
 
 
