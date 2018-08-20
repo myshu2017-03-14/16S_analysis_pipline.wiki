@@ -1,8 +1,8 @@
 
-> #### barplots of taxa
+## barplots of taxa
 
-> #### heatmap of taxa and samples
+## heatmap of taxa and samples
 
-> ####  Rank Abundance plots
+## Rank Abundance plots
 
-> #### Tree of samples
+## Tree of samples
