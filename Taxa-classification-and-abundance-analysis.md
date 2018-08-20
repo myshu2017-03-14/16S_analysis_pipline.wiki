@@ -8,7 +8,7 @@ The output is a `*html` file, you can open in the browser. And more information 
 
 Moreover, we can plots with R using group information in the map file. (using split otu table of each levels)
 ```
-3-alpha_analysis/taxa_bar_plots/taxa_bar_plot_for_myshu_cat_out_test.sh cat_taxa_abundance.16S mapping_file_for_R.txt 30 Type output
+3-alpha_analysis/taxa_plots/taxa_bar_plot_for_myshu_cat_out_test.sh cat_taxa_abundance.16S mapping_file_for_R.txt 30 Type output
 ```
 > Note:  the map file here is used for R, so the head must rm the "#". 
 
