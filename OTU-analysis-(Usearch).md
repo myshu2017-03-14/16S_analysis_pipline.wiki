@@ -63,7 +63,18 @@ Input parameters are output file path of `*___final_out` of each sample, output 
 The new otu table, such as level6 (genus) results just like below:
 ![otu_table_level6](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/otu_table_level6.png)
 
+## normalize OTU table
 
+First, we can use the BIOM toolkit to retrieve OTU table statistics:
+```
+biom summarize-table -i otu_table.biom -o summary.txt
+```
+Then we can choose the min depth of reads in the summary.txt to normalize the otu table.
+```
+2-otu_analysis/even_sample.sh otus_even_1992 1992 otu_table.biom
+```
+`otus_even_1992` is the output path of new biom file.
 
+There are many other ways to normalize otu table, such as DESeq2. If you want to know more, you can use `normalize_table.py -h` (qiime command)
 
 
