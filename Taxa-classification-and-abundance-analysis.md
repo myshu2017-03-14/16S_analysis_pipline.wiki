@@ -2,7 +2,7 @@
 ## barplots of taxa
 We can plots with qiime.
 ```
-summarize_taxa_through_plots.py -i otu_table.biom -o taxa_all/ -m map_file.txt -f -s -p 3-alpha_analysis/taxa_bar_plots/summarize_taxa_through_plots_para.txt
+summarize_taxa_through_plots.py -i otu_table.biom -o taxa_all/ -m map_file.txt -f -s -p 3-alpha_analysis/taxa_plots/summarize_taxa_through_plots_para.txt
 ```
 The output is a `*html` file, you can open in the browser. And more information can be obtained by hovering over the mouse on the plots.
 
@@ -17,7 +17,13 @@ Input parameters are the prefix of each level taxa table (full name is such as `
 Optionally, you can also use my shiny app to plots. the link is [Example2 taxa_bar_plot](https://github.com/myshu2017-03-14/R-plots)
 
 ## heatmap of taxa and samples
-
+```
+Rscript taxa_heatmap_plot_for_myshu_cat_out.r -h
+Usage: taxa_heatmap_plot_for_myshu_cat_out.r [-[-input_table_file|i] <character>] 
+[-[-input_map_file|m] <character>] [-[-class|c] <character>] [-[-top_n_taxa|t] [<integer>]] 
+[-[-min1_star|s] [<double>]] [-[-min2_plus|p] [<double>]] 
+[-[-output_file|o] <character>] [-[-legend_size|l] [<double>]] [-[-help|h]]
+```
 
 
 ## Rank Abundance plots
