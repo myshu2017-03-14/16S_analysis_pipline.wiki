@@ -2,11 +2,23 @@
 ## barplots of taxa
 We can plots with qiime.
 ```
-
+summarize_taxa_through_plots.py -i otu_table.biom -o taxa_all/ -m map_file.txt -f -s -p 3-alpha_analysis/taxa_bar_plots/summarize_taxa_through_plots_para.txt
 ```
+The output is a `*html` file, you can open in the browser. And more information can be obtained by hovering over the mouse on the plots.
 
+Moreover, we can plots with R using group information in the map file. (using split otu table of each levels)
+```
+3-alpha_analysis/taxa_bar_plots/taxa_bar_plot_for_myshu_cat_out_test.sh cat_taxa_abundance.16S mapping_file_for_R.txt 30 Type output
+```
+> Note:  the map file here is used for R, so the head must rm the "#". 
+
+Input parameters are the prefix of each level taxa table (full name is such as `cat_taxa_abundance.16S.level6.txt` ), and map file for R, top taxa to show and the output file path.
+
+Optionally, you can also use my shiny app to plots. the link is [Example2 taxa_bar_plot](https://github.com/myshu2017-03-14/R-plots)
 
 ## heatmap of taxa and samples
+
+
 
 ## Rank Abundance plots
 
