@@ -1,6 +1,8 @@
 ## Alpha rarefaction analysis (QIIME)
 
-`3-alpha_analysis/alpha_div.sh otu_table.biom mapping_file.txt rep_set.tre alpha_plots_921_10 921`
+```
+3-alpha_analysis/alpha_div.sh otu_table.biom mapping_file.txt rep_set.tre alpha_plots_921_10 921
+```
 
 The parameters : 
 1. biom format otu table
@@ -18,7 +20,9 @@ Or you can plot using R.
 ## compare alpha diversity analysis (QIIME and R)
 > Note that you should run alpha rarefaction analysis first. The input dir `alpha_div_collated/` is from  alpha rarefaction analysis results.
 
-`3-alpha_analysis/R_alpha_div/R_alpha_div.sh alpha_div_collated/ mapping_file.txt Type Alpha_out mapping_file_for_R.txt`
+```
+3-alpha_analysis/R_alpha_div/R_alpha_div.sh alpha_div_collated/ mapping_file.txt Type Alpha_out mapping_file_for_R.txt
+```
 
 `Type` is one of the header of map file, which is the class group that you want to compare. The plots in the `Alpha_out/` just as below:
 
