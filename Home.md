@@ -8,11 +8,6 @@ Contents
 4. [Alpha diversity analysis](https://github.com/myshu2017-03-14/16S_analysis_pipline/wiki/4-Alpha-diversity-analysis)
 
 
-## Comparative analysis
-> #### Lefse analysis
-> #### STAMP analysis
-> #### R stats analysis
-> #### Spearman correlation coefficient analysis of dominant taxa
 
 ## Predict metagenome with 16S data using Picrust
 
