@@ -22,7 +22,7 @@ Or you can plot using R.
 
 `Type` is one of the header of map file, which is the class group that you want to compare. The plots in the `Alpha_out/` just as below:
 
-![box](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/Cluster_simpson_ggplot_box.pdf)
-![violin](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/Cluster_simpson_ggplot_violin.pdf)
+![box](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/Cluster_simpson_ggplot_box.png)
+![violin](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/Cluster_simpson_ggplot_violin.png)
 
 
