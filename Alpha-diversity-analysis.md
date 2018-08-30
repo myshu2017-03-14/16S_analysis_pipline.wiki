@@ -29,4 +29,6 @@ Or you can plot using R.
 ![box](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/Cluster_simpson_ggplot_box.png)
 ![violin](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/Cluster_simpson_ggplot_violin.png)
 
+The P-values are labeled on the graph.
+
 
