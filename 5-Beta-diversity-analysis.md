@@ -52,8 +52,30 @@ And the plot just as below:
 > Note that, the R plot PCoa plots just the same as QIIME 2D plots.
 
 ## PCA analysis
+We're using `R ade4` for PCA analysis. 
+```
+Rscript 16S_analysis_pipline/4-beta_analysis/R_PCA_plots.r -i otu_table.sum.txt -m mapping_file_for_R.txt -l all -c Type -o . -a 1 -b 2
+```
+Usage: ./R_PCA_plots.r [-[-input_file|i] <character>] [-[-level|l] <integer>] [-[-input_map_file|m] <character>] [-[-class|c] <character>] [-[-filter_percent|f] <double>] [-[-pc1|a] <integer>] [-[-pc2|b] <integer>] [-[-output_dir|o] <character>] [-[-help|h]]
+
+You can also input the abundance table for different classification levels and use the **`-l`** parameters for fix output name.
+
+**`-a -b`** is to choose the axes.
+
+Example plot:
+![R_pca](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/R_pca.png)
 
 ## NMDS analysis
+```
+Rscript 16S_analysis_pipline/4-beta_analysis/R-NMDS_plot.r -i cat_taxa_abundance.16S.level6.out -m mapping_file_for_R.txt -c Type -n "NMDS level6" -o level6_Type_NDMS_plots.pdf
+```
+Usage: R-NMDS_plot.r [-[-input_table_file|i] <character>] [-[-input_map_file|m] <character>] [-[-help|h]] [-[-class|c] <character>] [-[-plot_name|n] <character>] [-[-output_file|o] <character>]
+
+Example plot:
+
+![r_nmds](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/R_nmds.png)
 
 ## UPGMA analysis
 UPGMA tree and barplots
+
+
