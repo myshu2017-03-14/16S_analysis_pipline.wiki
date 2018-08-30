@@ -76,6 +76,31 @@ Example plot:
 ![r_nmds](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/R_nmds.png)
 
 ## UPGMA analysis
-UPGMA tree and barplots
+```
+16S_analysis_pipline/4-beta_analysis/upgma.sh beta_div/ test_upgma_out mapping_file_for_R.txt Class 30
+```
+The parameters:
+1. beta_div/  # including beta diversity distance metrics
+1. test_upgma_out # output dir
+1. mapping_file_for_R.txt
+1. Class    # group header in map file
+1. 30       # Top n taxa in otu table
 
+The plots parameters:
+
+Usage: ./R-upgma.r [-[-input_tree_file|i] <character>] [-[-input_map_file|m] <character>] [-[-help|h]] [-[-class|c] <character>] [-[-top_n_taxa|t] <integer>] [-[-plot_name|n] <character>] [-[-output_file|o] <character>] [-[-legend_size|ls] [<integer>]] [-[-x_size|x] [<integer>]] [-[-x_dirct|d] [<integer>]] [-[-group_size|g] [<integer>]]
+
+The plot:
+![upgma](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/upgma.png)
+
+## Unifrac heatmap
+```
+Rscript 16S_analysis_pipline/4-beta_analysis/R_heat_map_beta_div.r -i beta_div/bray_curtis_otu_table_even_1707.txt -b bray_curtis -m mapping_file_for_R.txt -c Class -o R_heatmap
+```
+Usage: R_heat_map_beta_div.r [-[-beta_file|i] <character>] [-[-beta_name|b] <character>] [-[-map_file|m] <character>] [-[-class|c] <character>] [-[-legend_x_posion|x] <integer>] [-[-help|h]] [-[-output_dir|o] <character>]
+
+> Note that the output folder must already exist.
+
+The plot:
+![R_beta_heatmap](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/R_beta_heatmap.png)
 
