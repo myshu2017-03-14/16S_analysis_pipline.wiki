@@ -31,12 +31,26 @@ You will see three folders in the current folder.
 * test_PCoA_3D/   # 3D PCoA plots
 
 You can open a html file in last 2  folders as results. 
-For 2D PCoA results:
 
+For 2D PCoA results, you can see the specific point information as you move the mouse.
 ![qiime_2d_pcoa](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/qiime_2d_pcoa.gif)
 
-For 3D PCoA results:
+For 3D PCoA results, you can rotate the 3D plot, and choose a different color, group information, as well as different graphical parameters. And you can also show different axes, not only pc1, pc2 and pc3.
 ![qiime_3d_pcoa](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/qiime_3d_pcoa.gif)
+
+What's more, sometimes the PCoA results of qiime can not be used directly for article illustration. So we can replot using R. We need the beta diversity distance metrics as inputs.
+```
+Rscript 16S_analysis_pipline/4-beta_analysis/R-PCoA.r -i otu_table_even_1707_rm_5_with_taxonomy.sum.tsv -m mapping_file_for_R.txt -d beta_div/bray_curtis_otu_table_even_1707.txt -c Type -t y -o PCoA_$d\_$c.pdf
+```
+Usage: ./R-PCoA.r [-[-input_otu_file|i] <character>] [-[-input_map_file|m] <character>] [-[-input_dist_file|d] <character>] [-[-class|c] <character>] [-[-if_continue|t] <character>] [-[-output_file|o] <character>] [-[-help|h]]
+
+**`-t`** indicates whether the variable is a continuous variable.
+And the plot just as below:
+
+![r_pcoa](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/R_pcoa.png)
+
+> Note that, the R plot PCoa plots just the same as QIIME 2D plots.
+
 ## PCA analysis
 
 ## NMDS analysis
