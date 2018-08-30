@@ -30,11 +30,13 @@ You will see three folders in the current folder.
 * test_PCoA_2D/   # 2D PCoA plots
 * test_PCoA_3D/   # 3D PCoA plots
 
-You can open a html file in last 2  folders as results. Just as below:
+You can open a html file in last 2  folders as results. 
+For 2D PCoA results:
 
 ![qiime_2d_pcoa](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/qiime_2d_pcoa.gif)
 
-
+For 3D PCoA results:
+![qiime_3d_pcoa](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/qiime_3d_pcoa.gif)
 ## PCA analysis
 
 ## NMDS analysis
