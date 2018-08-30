@@ -32,6 +32,7 @@ You will see three folders in the current folder.
 
 You can open a html file in last 2  folders as results. Just as below:
 
+![qiime_2d_pcoa](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/qiime_2d_pcoa.gif)
 
 
 ## PCA analysis
