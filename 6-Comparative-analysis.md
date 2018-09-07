@@ -34,7 +34,8 @@ In the `test/`. We will get the plots:
 ![Lefse3](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/Lefse3.png)
 
 ## STAMP analysis
-STAMP is a windows software. More you can see this [link](http://mp.weixin.qq.com/s?__biz=MzUzMjA4Njc1MA==&mid=2247485688&idx=1&sn=24aa46685dfd88c022bde2116295170d&chksm=fab9e249cdce6b5f87d5c3315df4cc9354ec60c02adb7079908d7a53af7d7874b4c11dac0662&mpshare=1&scene=1&srcid=0529EcBdKfIT0zCM4y5cOwvl#rd)
+STAMP is a windows software. More you can see this [link](http://mp.weixin.qq.com/s?__biz=MzUzMjA4Njc1MA==&mid=2247485688&idx=1&sn=24aa46685dfd88c022bde2116295170d&chksm=fab9e249cdce6b5f87d5c3315df4cc9354ec60c02adb7079908d7a53af7d7874b4c11dac0662&mpshare=1&scene=1&srcid=0529EcBdKfIT0zCM4y5cOwvl#rd).
+
 The output plots of STAMP just as below:
 ![PCA](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/STAMP_PCA.png)
 ![heatmap](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/STAMP_heatmap.png)
@@ -42,4 +43,11 @@ The output plots of STAMP just as below:
 ![box](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/STAMP_box.png)
 
 ## R stats analysis
+We use R `stats` packages.
+
+`Wilcox.test` function was used to calculate the difference between the two groups, and p value was corrected by `p.adjust(p,method = "FDR ",n = length(p))`.
+
+`kruskal.test` function was used to calculate the difference among greater than the two groups, and p value was corrected by `p.adjust(p,method = "FDR ",n = length(p))`.
+
 ## Spearman correlation coefficient analysis of dominant taxa
+After we found differences of groups. We can use Top30 taxa at genus level (or a certain level) to generate spearman correlation heatmap plot using R `corrplot` package.So that we can find important patterns and relations between dominant taxa.
