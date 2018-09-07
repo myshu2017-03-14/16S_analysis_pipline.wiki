@@ -51,3 +51,5 @@ We use R `stats` packages.
 
 ## Spearman correlation coefficient analysis of dominant taxa
 After we found differences of groups. We can use Top30 taxa at genus level (or a certain level) to generate spearman correlation heatmap plot using R `corrplot` package.So that we can find important patterns and relations between dominant taxa.
+The heatmap just as below:
+![spearman_heatmap](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/spearman_heatmap.png)
