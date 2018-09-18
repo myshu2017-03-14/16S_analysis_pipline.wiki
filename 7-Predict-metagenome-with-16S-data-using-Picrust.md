@@ -52,10 +52,19 @@ biom convert -i result/metagenome_predictions.L3.biom -o result/metagenome_predi
 sed -i '/# Const/d;s/#OTU //g' result/metagenome_predictions.L3.txt
 ```
 
+You can plot heatmap or other plots using those txt file, like OTU table.
+
 ## metagenome contributions analysis (for select KO or modules)
 ```
 metagenome_contributions.py -i result/normalized_otus.biom -l K00001,K00002,K00004 -o result/ko_metagenome_contributions.tab
 ```
+You can plot a barplots using microbiome_helper tools. The command just like below:
+```
+/usr/local/prg/microbiome_helper/plot_metagenome_contributions.R --input metagenome_contributions.txt --output K01727_contrib.pdf --function_id K01727 --rank Genus 
+```
+The plots:
+
+
 ## convert format to STAMP
 ```
 biom convert -i metagenome_predictions.L2.biom -o metagenome_predictions.L2_json.biom --to-json
