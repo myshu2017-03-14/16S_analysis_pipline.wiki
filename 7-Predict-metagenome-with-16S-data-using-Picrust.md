@@ -63,7 +63,8 @@ You can plot a barplots using microbiome_helper tools. The command just like bel
 /usr/local/prg/microbiome_helper/plot_metagenome_contributions.R --input metagenome_contributions.txt --output K01727_contrib.pdf --function_id K01727 --rank Genus 
 ```
 The plots:
-#https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/example_ko_L3_contrib_Class_K01897.png
+
+![example_ko_L3_contrib_Class_K01897](https://github.com/myshu2017-03-14/16S_analysis_pipline/blob/master/images/example_ko_L3_contrib_Class_K01897.png)
 
 ## convert format to STAMP
 ```
